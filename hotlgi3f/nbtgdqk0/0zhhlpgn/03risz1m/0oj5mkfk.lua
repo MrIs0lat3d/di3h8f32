@@ -1,0 +1,23 @@
+local data = {
+    "yee52qr7",
+    "iaacqmoz",
+    "ybalh89t",
+    "7v62e1ow",
+    "tg5w9yuv",
+    "ja6oa0ao",
+    "uio4ql3i",
+    "yyfv8bgs",
+    "0hy6x98b",
+    "tw4slz29",
+    "mdywcylg",
+    "dfz08q5n",
+    "8np3rbpq",
+    "hmhl5m68",
+    "ivon6zun",
+    "gw58elez",
+    "v82jg94e",
+    "wly7vy9o",
+    "i45w7oz2",
+    "fkjk63ix",
+}
+return data

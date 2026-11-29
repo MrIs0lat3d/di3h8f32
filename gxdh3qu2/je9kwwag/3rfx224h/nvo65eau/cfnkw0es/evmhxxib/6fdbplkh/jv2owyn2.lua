@@ -1,0 +1,23 @@
+local data = {
+    "ntyudnvv",
+    "3s1st5du",
+    "o3lnk6v1",
+    "2mk1ixcc",
+    "xs0g3s0a",
+    "fk00fvdi",
+    "70o936za",
+    "cervi6x5",
+    "6w8jkykj",
+    "srj2r5bh",
+    "e7v7643e",
+    "ipuqcuw0",
+    "xwnowjo4",
+    "n65f4hmr",
+    "bmqz1ol0",
+    "rp6do139",
+    "8euvu0fa",
+    "gwdjzw3l",
+    "g1gpjnng",
+    "a02jccri",
+}
+return data
